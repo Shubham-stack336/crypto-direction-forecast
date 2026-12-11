@@ -1,11 +1,25 @@
-/** Project mark: a block (hexagon) holding the three answers the model can give: up, sideways, down. */
+/** CryptoPulse AI mark: Neural bird formed by connected data nodes. */
 export function LogoMark({ size = 36 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true">
-  <path d="M32 3 57 17.5v29L32 61 7 46.5v-29Z" fill="#ffffff" stroke="#1c2320" strokeWidth="2.5" strokeLinejoin="round" />
-  <path d="M20 26 32 13l12 13" fill="none" stroke="#2fa45a" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
-  <path d="M20 32h24" fill="none" stroke="#b98a1d" strokeWidth="5.5" strokeLinecap="round" />
-  <path d="M20 38l12 13 12-13" fill="none" stroke="#c8506a" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
+      <rect width="64" height="64" rx="15" fill="#0B2142" />
+      <g stroke="#1CB5D8" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" fill="none">
+        <line x1="14" y1="30" x2="23" y2="19" />
+        <line x1="23" y1="19" x2="32" y2="30" />
+        <line x1="23" y1="19" x2="32" y2="46" />
+        <line x1="32" y1="30" x2="32" y2="46" />
+        <line x1="41" y1="19" x2="32" y2="30" />
+        <line x1="41" y1="19" x2="32" y2="46" />
+        <line x1="50" y1="30" x2="41" y2="19" />
+      </g>
+      <g>
+        <circle cx="14" cy="30" r="3.6" fill="#A78BFA" />
+        <circle cx="32" cy="30" r="3.6" fill="#A78BFA" />
+        <circle cx="50" cy="30" r="3.6" fill="#A78BFA" />
+        <circle cx="23" cy="19" r="3.6" fill="#22D3EE" />
+        <circle cx="41" cy="19" r="3.6" fill="#22D3EE" />
+        <circle cx="32" cy="46" r="3.6" fill="#22D3EE" />
+      </g>
     </svg>
   );
 }
@@ -14,7 +28,7 @@ export function Logo() {
   return (
     <span className="logo">
       <LogoMark />
-      <span>Crypto Direction</span>
+      <span>CryptoPulse AI</span>
     </span>
   );
 }

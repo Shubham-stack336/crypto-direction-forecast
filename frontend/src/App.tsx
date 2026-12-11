@@ -37,7 +37,7 @@ function Layout() {
   const { pathname } = useLocation();
   useEffect(() => {
     const here = NAV.find((n) => n.to !== "/" && pathname.startsWith(n.to));
-    document.title = here ? `${here.label} · Crypto Direction` : "Crypto Direction";
+    document.title = here ? `${here.label} · CryptoPulse AI` : "CryptoPulse AI";
     window.scrollTo(0, 0);
   }, [pathname]);
 
@@ -45,7 +45,7 @@ function Layout() {
     <div className="shell">
       <a className="skip" href="#main">Skip to content</a>
       <header className="top">
-        <Link to="/" aria-label="Crypto Direction, home">
+        <Link to="/" aria-label="CryptoPulse AI, home">
           <Logo />
         </Link>
         <nav className="nav" aria-label="Main">
